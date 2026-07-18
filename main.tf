@@ -1,6 +1,6 @@
 ### PROVIDER
 provider "google" {
-  project = "advancedterraform" #replace this with your project-id
+  project = "linear-equator-502806-s4" #terraform project identifier
   region  = "us-central1"
   zone    = "us-central1-a"
 }
